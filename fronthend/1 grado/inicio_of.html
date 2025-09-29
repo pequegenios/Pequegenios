@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard de Estudiantes - Inicio</title>
+<link rel="stylesheet" href="inicio_of.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1>📊 Panel de Control de Estudiantes</h1>
+      <nav>
+        <a href="inicio.html">Detalle de Tareas</a>
+        <a href="creacion_estudiantes.html">Registrar Estudiantes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección de introducción -->
+    <section class="intro">
+      <h2>Bienvenido al Dashboard</h2>
+      <p>Este panel te permite supervisar rápidamente la información de todos los estudiantes registrados. Podrás ver cuántos estudiantes hay por perfil, quienes ya han realizado sus tareas, y acceder a las secciones de registro y detalles de tareas.</p>
+    </section>
+
+    <!-- Sección de tarjetas de resumen -->
+    <section class="totals">
+      <div class="card total-card">
+        <h3>Total Estudiantes</h3>
+        <p id="totalEstudiantes">0</p>
+        <small>Todos los estudiantes registrados en el sistema</small>
+      </div>
+      <div class="card autismo-card">
+        <h3>Estudiantes Autistas</h3>
+        <p id="totalAutistas">0</p>
+        <small>Estudiantes que requieren atención especial por perfil autista</small>
+      </div>
+      <div class="card auditiva-card">
+        <h3>Problemas Auditivos</h3>
+        <p id="totalAuditivos">0</p>
+        <small>Estudiantes con necesidades auditivas especiales</small>
+      </div>
+      <div class="card visual-card">
+        <h3>Problemas Visuales</h3>
+        <p id="totalVisuales">0</p>
+        <small>Estudiantes con necesidades visuales especiales</small>
+      </div>
+      <div class="card catico-card">
+        <h3>Estudiantes Caticos</h3>
+        <p id="totalCaticos">0</p>
+        <small>Estudiantes con perfil catico</small>
+      </div>
+      <div class="card tarea-card">
+        <h3>Tareas Completadas</h3>
+        <p id="totalTareas">0</p>
+        <small>Estudiantes que ya completaron sus actividades</small>
+      </div>
+    </section>
+
+    <!-- Sección de gráficos -->
+    <section class="charts">
+      <div class="chart-container">
+        <h3>Distribución de Estudiantes por Perfil</h3>
+        <canvas id="perfilChart"></canvas>
+        <p>Visualiza cuántos estudiantes pertenecen a cada categoría, para planificar estrategias de enseñanza adaptadas a sus necesidades.</p>
+      </div>
+      <div class="chart-container">
+        <h3>Progreso de Tareas</h3>
+        <canvas id="tareasChart"></canvas>
+        <p>Observa el porcentaje de estudiantes que ya han realizado sus tareas y los que aún tienen pendientes.</p>
+      </div>
+    </section>
+
+    <!-- Sección de información adicional -->
+    <section class="info-section">
+      <div class="info-card">
+        <h3>Sección Registro</h3>
+        <p>En <strong>Registrar Estudiantes</strong> puedes crear nuevos perfiles de estudiantes y asignarles sus datos iniciales.</p>
+      </div>
+      <div class="info-card">
+        <h3>Sección Tareas</h3>
+        <p>En <strong>Detalle de Tareas</strong> podrás ver quién ha completado las actividades, gestionar el seguimiento y actualizar estados de tareas.</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>Dashboard de Estudiantes - Innovakids &copy; 2025</p>
+    </footer>
+  </main>
+
+  <script src="inicio_of.js"></script>
+</body>
+</html>
